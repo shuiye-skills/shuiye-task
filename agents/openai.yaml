@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shuiye Task"
+  short_description: "从 PRD 生成并增量维护可追溯开发任务"
+  default_prompt: "使用 $shuiye-task 将当前项目 PRD 转换为开发任务，或同步需求、原型和任务状态变化。"
